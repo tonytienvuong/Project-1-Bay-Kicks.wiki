@@ -80,11 +80,5 @@ There are two CSS files.
 The look is black text on a white background. Custom class names begin with `bk-` so they
 never clash with Bootstrap's own classes.
 
-## What I found hardest
-
-The hardest and most interesting part of the project was the login system. I had never
-built one, and it turned out to be much more than two boxes and a button. The form has to
-stop the browser doing its own checking, or its popup appears instead of my error
-messages. Each error has to sit next to the field it belongs to.
 
 
