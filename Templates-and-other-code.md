@@ -78,6 +78,8 @@ The JavaScript written for this project, rather than supplied by a library, is t
 state in `App.jsx` with its add, increase, decrease and remove handlers, and the
 validation logic in the two account views.
 
+
+## AI USAGE
 I used an AI coding assistant on this project. It runs in the command line, not as a chat window. What I did with AI:
 
 1. Learning React
