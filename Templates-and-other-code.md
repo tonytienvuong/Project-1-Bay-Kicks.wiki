@@ -101,30 +101,33 @@ state in `App.jsx` with its add, increase, decrease and remove handlers, and the
 validation logic in the two account views.
 
 
-## AI USAGE
-I used an AI coding assistant on this project. It runs in the command line, not as a chat window. What I did with AI:
+## AI tools used
 
-1. Learning React
+I used Claude Code, Anthropic's command-line coding agent [7], on this project. It was
+used in four distinct ways.
 
-I typed the React components and with the help of AI for syntax and systematic review. For each one the assistant gave me a short reference on the syntax that component needed, like how a props list is written or how a form submit is handled. Then I try to write the file and had it checked before moving on. It usually is wrong but it will fix the issue and point it out for me
+1. **Syntax reference and review while I wrote the components.** I wrote the JSX myself,
+   but the assistant supplied short references on the syntax each component needed (how a
+   props list is written, how a form submit handler works) and reviewed each file against
+   the spec before I moved on. My work: ProductCard, ProductDetailView, CreateAccountView.
 
-Some examples include: ProductCard, ProductDetailView, CreateAccountView
+2. **Helping build and edit files.** ShopView (pagination), CartView and CartItem, the
+   cart wiring in App.jsx, the two CSS files, products.json, the image processing, and the
+   project setup. Files edited with AI assistance: ProductCard, ProductDetailView,
+   CreateAccountView, AccountView, CartItem, CartView.
 
+3. **Verification.** Every file was checked rather than assumed correct — line-by-line
+   review against the spec and oxlint after each change.
 
-2. Learning syntax and implement new systems
+4. **Organising the wiki.** It helped structure the five wiki pages from the brief's
+   checklist and corrected me when I misunderstood how a piece of the code worked.
 
-ShopView for pagination, CartView for the cart page, the App.jsx wiring, the two CSS files, the products.json data, the 25 product photos, and the project setup in general to be organize.
-Four more files were edit through the use of AI. ProductCard and ProductDetailView , CreateAccountView, and AccountView, CartItem and CartView.
+What came from libraries rather than AI or me — React and Bootstrap themselves — is
+covered under "Libraries used" above.
 
+And add to the bottom of the existing Citations block:
 
-
-3. Verifications
-
-The assistant also acted as a checker. Every file was verified rather than assumed to be right, both while I was writing it and after each change. The components I typed were compared line by line and linted. Mistakes and typos were caught before I moved on, such as a file that had been saved under the wrong name.
-
-
-4. Writing and organising the wiki
-
-I used the agent to help organise the wiki by creating empty and we would walk through it one by one and make the files together. It also reduced my confusion if i misunderstood some system and would correct me if I was wrong. 
+[7] Anthropic, "Claude Code," claude.com. [Online]. Available:
+https://claude.com/claude-code. [Accessed: Oct. 2, 2026].
 
 
