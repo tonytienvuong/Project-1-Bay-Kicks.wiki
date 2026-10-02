@@ -14,7 +14,7 @@ https://youtu.be/uVxlPt4UqLY
 1. Nothing typed — click **Create account** with every field empty. Three errors appear,
    each under its own field: "Login is required.", "Password is required.", "Email is
    required."
-2. Partial — type a login, a password under 8 characters, and an  without email 
+2. Partial — type a login, a password under 8 characters, and an empty email field,
    then submit. 
    "Password must be at least 8 characters." and "Email is required" error should pop up
 3. Everything valid — fill in a login, an 8 or more character password, and a valid email,

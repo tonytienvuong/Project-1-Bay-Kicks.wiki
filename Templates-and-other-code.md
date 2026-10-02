@@ -103,7 +103,7 @@ validation logic in the two account views.
 
 ## AI tools used
 
-I used Claude Code, Anthropic's command-line coding agent [7], on this project. It was
+I used Claude Code, Anthropic's command-line coding agent [26], on this project. It was
 used in four distinct ways.
 
 1. **Syntax reference and review while I wrote the components.** I wrote the JSX myself,
@@ -125,9 +125,7 @@ used in four distinct ways.
 What came from libraries rather than AI or me — React and Bootstrap themselves — is
 covered under "Libraries used" above.
 
-And add to the bottom of the existing Citations block:
-
-[7] Anthropic, "Claude Code," claude.com. [Online]. Available:
+[26] Anthropic, "Claude Code," claude.com. [Online]. Available:
 https://claude.com/claude-code. [Accessed: Oct. 2, 2026].
 
 
