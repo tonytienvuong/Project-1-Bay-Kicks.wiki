@@ -3,20 +3,33 @@
 The brief asks for the site to work on both large and small screens, with the navigation
 changing from a row to a stack, and for an explanation of how Bootstrap makes that happen.
 
-## Screenshots
+## Wide screens, 1440 pixels across
 
-Wide screen, 1440 pixels across:
+The home page. The navigation links sit in a row on the right.
 
-1. `wide-home.png`
-2. `wide-shop.png`
-3. `wide-detail.png`
+![Home page at wide resolution](wide-home.png)
 
-Phone-sized, 390 pixels across:
+The shop page. Three product cards per row.
 
-1. `narrow-home.png`
-2. `narrow-shop.png`
-3. `narrow-nav-collapsed.png` — the links are gone, replaced by a hamburger button
-4. `narrow-nav-open.png` — the hamburger clicked, showing the links stacked vertically
+![Shop page at wide resolution](wide-shop.png)
+
+A product page. The photo is on the left and the details are on the right.
+
+![Product page at wide resolution](wide-detail.png)
+
+## Phone-sized, 390 pixels across
+
+The home page. The navigation links are gone, replaced by a hamburger button.
+
+![Home page at phone width](narrow-home.png)
+
+The shop page. One card per row, with the details stacked under the photo.
+
+![Shop page at phone width](narrow-shop.png)
+
+The hamburger clicked open. The links stack vertically above the content.
+
+![Phone navigation expanded](narrow-nav-open.png)
 
 ## What changes when the screen gets smaller
 
@@ -28,7 +41,7 @@ Phone-sized, 390 pixels across:
 
 ## Does it actually work? Yes
 
-I had my LLM agent measured the live site at nine widths, from 1440 pixels down to 320.
+My agent measured the live site at nine widths, from 1440 pixels down to 320.
 
 1. 1440 pixels — three cards per row, no hamburger
 2. 1200 pixels — three cards per row, no hamburger
@@ -123,4 +136,33 @@ Other Bootstrap classes in use:
    full width.
 6. `form-label`, `form-control` and `form-select` style the form fields.
 
+## The custom CSS
 
+Two small additions in `src/App.css`, because Bootstrap's defaults needed adjusting on
+small screens:
+
+```css
+@media (max-width: 991.98px) {
+  .bk-navbar .navbar-nav { padding: 0.75rem 0; }
+  .bk-hero { padding: 2.5rem 0 2rem; }
+  .bk-hero h1 { font-size: 1.875rem; }
+}
+
+@media (max-width: 575.98px) {
+  .bk-hero h1 { font-size: 1.625rem; }
+}
+```
+
+The first gives the stacked links some breathing room and shrinks the heading on the home
+page. The second shrinks that heading a little more on a phone.
+
+The breakpoint numbers match Bootstrap's own, which is why the custom rules change at
+exactly the same moment as the grid.
+
+The cart's quantity row and the page number buttons wrap onto a second line rather than
+overflowing, and that is why the page never scrolls sideways on a narrow screen.
+
+## What I found hardest
+
+I expected the navigation to be difficult, and it was not. It was one extra class on the
+`nav` element and two attributes on the button, and Bootstrap handled the rest.

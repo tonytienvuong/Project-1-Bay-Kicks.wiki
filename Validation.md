@@ -41,4 +41,17 @@ The same page was checked again afterwards: no errors.
 
 ## What I expected
 
+I expected the check on the web address to be enough. It passed with no errors, so I
+thought the page was clean. Checking the page after it loaded instead found 20 errors,
+which is the whole reason both checks were needed.
+
 ## Screenshots
+
+The deployed address:
+
+![Validator result for the deployed address](validation-url-result.png)
+
+The page after loading, which is the one that found the errors:
+
+![Validator result for the loaded page](validation-rendered-result.png)
+
